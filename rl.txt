@@ -1,0 +1,171 @@
+If you want the **topic names** for a complete Reinforcement Learning roadmap, here is a logical learning order from beginner to advanced.
+
+## Phase 1: Reinforcement Learning Fundamentals
+
+1. Introduction to Reinforcement Learning
+2. Agent
+3. Environment
+4. State (Observation)
+5. Action
+6. Reward
+7. Episode
+8. Policy
+9. Value Function
+10. Q-Value (Action-Value Function)
+11. Exploration vs Exploitation
+12. Discount Factor (?)
+13. Return (Cumulative Reward)
+
+---
+
+## Phase 2: Gymnasium (OpenAI Gym)
+
+1. What is Gymnasium?
+2. Installing Gymnasium
+3. Creating Environments
+4. Observation Space
+5. Action Space
+6. `reset()`
+7. `step()`
+8. `render()`
+9. Wrappers
+10. Benchmark Environments
+
+---
+
+## Phase 3: Mathematical Foundations
+
+1. Probability
+2. Expected Value
+3. Conditional Probability
+4. Markov Property
+5. Markov Chains
+6. Markov Reward Process (MRP)
+7. Markov Decision Process (MDP)
+8. Bellman Equation
+9. Bellman Optimality Equation
+
+---
+
+## Phase 4: Classical Reinforcement Learning
+
+1. Multi-Armed Bandit
+2. Epsilon-Greedy Algorithm
+3. Upper Confidence Bound (UCB)
+4. Thompson Sampling
+5. Dynamic Programming
+6. Policy Evaluation
+7. Policy Improvement
+8. Policy Iteration
+9. Value Iteration
+10. Monte Carlo Methods
+11. Temporal Difference (TD) Learning
+12. SARSA
+13. Q-Learning
+14. Expected SARSA
+
+---
+
+## Phase 5: Function Approximation
+
+1. Feature Engineering
+2. Linear Function Approximation
+3. Neural Networks for RL
+
+---
+
+## Phase 6: Deep Reinforcement Learning
+
+1. Deep Q-Network (DQN)
+2. Experience Replay
+3. Target Network
+4. Double DQN
+5. Dueling DQN
+6. Prioritized Experience Replay
+7. Rainbow DQN
+
+---
+
+## Phase 7: Policy Gradient Methods
+
+1. Policy Gradient
+2. REINFORCE Algorithm
+3. Advantage Function
+4. Baseline Methods
+
+---
+
+## Phase 8: Actor-Critic Methods
+
+1. Actor-Critic
+2. Advantage Actor-Critic (A2C)
+3. Asynchronous Advantage Actor-Critic (A3C)
+4. Proximal Policy Optimization (PPO)
+5. Trust Region Policy Optimization (TRPO)
+6. Deep Deterministic Policy Gradient (DDPG)
+7. Twin Delayed DDPG (TD3)
+8. Soft Actor-Critic (SAC)
+
+---
+
+## Phase 9: Advanced Reinforcement Learning
+
+1. Model-Based Reinforcement Learning
+2. Model-Free Reinforcement Learning
+3. Offline Reinforcement Learning
+4. Multi-Agent Reinforcement Learning
+5. Hierarchical Reinforcement Learning
+6. Inverse Reinforcement Learning
+7. Imitation Learning
+8. Curriculum Learning
+
+---
+
+## Phase 10: Practical Projects
+
+1. CartPole
+2. FrozenLake
+3. MountainCar
+4. Taxi
+5. LunarLander
+6. Atari Games
+7. Self-Driving Car Simulation
+8. Robot Navigation
+9. Game Playing AI
+10. Trading Agent
+
+### Recommended learning order
+
+```text
+RL Basics
+      ?
+Gymnasium
+      ?
+MDP
+      ?
+Bellman Equation
+      ?
+Multi-Armed Bandit
+      ?
+Dynamic Programming
+      ?
+Monte Carlo
+      ?
+Temporal Difference
+      ?
+SARSA
+      ?
+Q-Learning
+      ?
+Deep Q-Network (DQN)
+      ?
+Policy Gradient
+      ?
+Actor-Critic
+      ?
+PPO
+      ?
+SAC / TD3 / Advanced RL
+```
+
+This roadmap takes you from the fundamental concepts to the algorithms used in modern reinforcement learning research and applications.
